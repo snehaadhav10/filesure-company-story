@@ -1,0 +1,70 @@
+{
+  "company": {
+    "name": "Aarohan Industrial Systems Private Limited",
+    "cin": "U29100MH2019PTC326481",
+    "industry": "Industrial machinery and components",
+    "incorporation_date": "2019-08-14",
+    "registered_office": "Pune, Maharashtra, India",
+    "status": "Active",
+    "note": "Fictional company and synthetic filing data created solely for this project. Not an actual MCA record."
+  },
+  "filings": [
+    {
+      "financial_year": "FY 2020-21",
+      "filed_on": "2021-09-28",
+      "form": "AOC-4",
+      "revenue": 8.4,
+      "expenses": 7.6,
+      "profit": 0.8,
+      "event": "First full-year financial statement filed.",
+      "source_note": "Revenue, expenses and profit are internally consistent."
+    },
+    {
+      "financial_year": "FY 2021-22",
+      "filed_on": "2022-09-30",
+      "form": "AOC-4",
+      "revenue": 12.1,
+      "expenses": 10.9,
+      "profit": 1.2,
+      "event": "Sales expanded as the company added two regional distributors.",
+      "source_note": "Revenue, expenses and profit are internally consistent."
+    },
+    {
+      "financial_year": "FY 2022-23",
+      "filed_on": "2023-10-18",
+      "form": "AOC-4",
+      "revenue": 10.6,
+      "expenses": 11.4,
+      "profit": -0.8,
+      "event": "Revenue declined and the company reported a loss while investing in production capacity.",
+      "source_note": "Revenue is lower than the prior year; reported loss is consistent with expenses exceeding revenue."
+    },
+    {
+      "financial_year": "FY 2023-24",
+      "filed_on": "2024-10-04",
+      "form": "AOC-4",
+      "revenue": 16.8,
+      "expenses": 14.7,
+      "profit": 2.1,
+      "event": "The business returned to profitability and revenue recovered.",
+      "source_note": "A separate summary field in the source filing states profit as \u20b92.4 crore; the detailed income statement implies \u20b92.1 crore. The dashboard uses the detailed statement and flags the mismatch.",
+      "summary_profit": 2.4
+    },
+    {
+      "financial_year": "FY 2024-25",
+      "filed_on": "2025-11-21",
+      "form": "AOC-4",
+      "revenue": 21.5,
+      "expenses": 18.2,
+      "profit": 3.3,
+      "event": "Revenue and profit reached their highest reported levels in the dataset.",
+      "source_note": "Financial figures are internally consistent. Filing date is later than the prior-year pattern; shown as a timing observation, not a compliance conclusion."
+    }
+  ],
+  "units": "INR crore",
+  "data_limitations": [
+    "All company identifiers, events and financial figures are fictional and synthetic.",
+    "This demo is not connected to the Ministry of Corporate Affairs and does not verify statutory compliance.",
+    "The FY 2023-24 summary profit differs from the detailed statement. Detailed statement profit is used for charts and calculations, and the discrepancy is flagged."
+  ]
+}
